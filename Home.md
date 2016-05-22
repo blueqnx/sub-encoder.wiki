@@ -1,4 +1,4 @@
-**Welcome to the sub-encoder wiki!**
+**Subtitles UTF-8 Encoder**
 
 Convert subtitles to standard utf-8 for using with media servers
 
